@@ -1,0 +1,11 @@
+name: hermes-multi-send
+version: 0.1.0
+description: "Queue and send multiple proactive messages with delays via platform APIs."
+author: "gejifeng"
+kind: standalone
+provides_tools:
+  - multi_send_enqueue
+  - multi_send_status
+  - multi_send_cancel
+provides_hooks:
+  - on_session_start
